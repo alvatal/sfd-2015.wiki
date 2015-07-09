@@ -37,3 +37,4 @@ TODO:
    - eelteavitus 48..24h enne üritust (pressiteade, hommikusel/loetaval ajal)
    - kokkuvõte peale toimumist
 
+Avalehel http://wiki.softwarefreedomday.org/ on mitmesugust kasulikku materjali...
