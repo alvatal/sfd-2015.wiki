@@ -29,8 +29,9 @@ TODO:
      - https://github.com/alvatal/alvatal/tree/master/logo
    - ...
  - PR
-   - eelinfo uudisnupud
-   - eelteavitus 48..24h enne üritust (pressiteade)
    - paar blogiposti nädalake-kaks enne ?
+   - eelinfo uudisnuppude tekstid
+   - eelteavitus 48..24h enne üritust (pressiteade, hommikusel/loetaval ajal)
+   - kokkuvõte peale toimumist
 
 
