@@ -6,9 +6,9 @@ Kõnetada kõigi jaoks mõistetava sõnumiga vaba ja avatud tarkvara olulisust t
 
 TODO:
  - orgunn:
-  - päev kokku leppida (NV või mitte) #1
-  - koht kokku lppida #2
-  - LV kooskõlastus (Martin) #3
+  - päev kokku leppida (NV või mitte) [#1](/alvatal/sfd-2015/issues/1)
+  - koht kokku lppida [#2](/alvatal/sfd-2015/issues/2)
+  - LV kooskõlastus (Martin) [#3](/alvatal/sfd-2015/issues/3)
     - https://akis.tallinn.ee/
   - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
   - ITK jms hakkajaid noori kaasata
