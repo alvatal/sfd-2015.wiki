@@ -9,7 +9,6 @@ TODO:
   - [päev kokku leppida (NV või mitte)](/alvatal/sfd-2015/issues/1)
   - [koht kokku lppida](/alvatal/sfd-2015/issues/2)
   - LV kooskõlastus (Martin) [#3](/alvatal/sfd-2015/issues/3)
-    - https://akis.tallinn.ee/
   - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
   - ITK jms hakkajaid noori kaasata
   - meeskonna nimekiri
