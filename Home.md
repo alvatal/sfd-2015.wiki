@@ -19,6 +19,8 @@ TODO:
   - pink/pingid (Martin)
   - laud (Martin)
   - banner(id)
+    - Software Freedom Day banner (Tartus on 1 poolik)
+    - Alvatali pullup banner teha (~80€)
   - t-särgid meeskonnale
  - nänn (€€€!!!)
    - flaierid (Lauri, Märt?)
