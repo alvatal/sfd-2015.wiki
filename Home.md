@@ -18,9 +18,10 @@ TODO:
   - telk (Martin)
   - pink/pingid (Martin)
   - laud (Martin)
-  - banner(id)
+  - bannerid:
     - Software Freedom Day banner (Tartus on 1 poolik, Märdil üks terve ka)
     - Alvatali pullup banner teha (~80€)
+    - mingi päevakohane sõnumiplagu? "Nõudke hästivarustatud kauplustest"
   - t-särgid meeskonnale
  - nänn (€€€!!!)
    - flaierid (Lauri, Märt?)
