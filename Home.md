@@ -29,6 +29,7 @@ TODO:
    - ...
  - PR
    - eelinfo uudisnupud
+   - eelteavitus 48..24h enne üritust (pressiteade)
    - paar blogiposti nädalake-kaks enne ?
 
 
