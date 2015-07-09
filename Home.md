@@ -14,6 +14,7 @@ TODO:
   - meeskonna nimekiri
   - **läbi töötatud lihtne ja relevantne sõnum**
     - #1 http://kysi-mult-linuxit.alvatal.ee/kysi-mult.html
+    - #2 http://wiki.softwarefreedomday.org/Marketing/EventSlogans
  - varustus
   - telk (Martin)
   - pink/pingid (Martin)
