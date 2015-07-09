@@ -25,6 +25,8 @@ TODO:
    - kleepsud (Lauri)
      - https://github.com/alvatal/alvatal/tree/master/logo
    - ...
-
+ - PR
+   - eelinfo uudisnupud
+   - paar blogiposti nädalake-kaks enne ?
 
 
