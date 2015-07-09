@@ -17,6 +17,7 @@ TODO:
   - telk (Martin)
   - pink/pingid (Martin)
   - laud (Martin)
+  - [kiosk/veebisait/wizard](/alvatal/sfd-2015/issues/3)
   - bannerid:
     - Software Freedom Day banner (Märt)
     - Alvatali pullup banner teha (~80€)
