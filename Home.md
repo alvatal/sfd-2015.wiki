@@ -15,7 +15,7 @@ TODO:
   - **läbi töötatud lihtne ja relevantne sõnum**
     - #1 http://kysi-mult-linuxit.alvatal.ee/kysi-mult.html
     - #2 http://wiki.softwarefreedomday.org/Marketing/EventSlogans
-    - #3 http://static.fsf.org/nosvn/FSF30-video/FSF_30_720p.webm (vt [muud materjalid ka](http://static.fsf.org/nosvn/FSF30-video/))
+    - #3 [FSF30 video](http://static.fsf.org/nosvn/FSF30-video/FSF_30_720p.webm) (vt [muud materjalid ka](http://static.fsf.org/nosvn/FSF30-video/))
  - varustus
   - telk (Martin)
   - pink/pingid (Martin)
