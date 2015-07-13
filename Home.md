@@ -12,10 +12,7 @@ TODO:
   - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
   - ITK jms hakkajaid noori kaasata
   - meeskonna nimekiri
-  - **läbi töötatud lihtne ja relevantne sõnum**
-    - #1 http://kysi-mult-linuxit.alvatal.ee/kysi-mult.html
-    - #2 http://wiki.softwarefreedomday.org/Marketing/EventSlogans
-    - #3 [FSF30 video](http://static.fsf.org/nosvn/FSF30-video/FSF_30_720p.webm) (vt [muud materjalid ka](http://static.fsf.org/nosvn/FSF30-video/))
+  - **[läbi töötatud lihtne ja relevantne sõnum](/alvatal/sfd-2015/issues/5)**
  - varustus
   - telk (Martin)
   - pink/pingid (Martin)
