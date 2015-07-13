@@ -31,6 +31,7 @@ TODO:
      - https://github.com/alvatal/alvatal/tree/master/logo
      - http://wiki.softwarefreedomday.org/Artwork
    - ... -> kas [kysi-mult-linuxit](http://kysi-mult-linuxit.alvatal.ee/kampaaniast.html) materjalid ei sobiks teha banneriks, T-särgiks, kleepsuks, flaieriks jne?
+   - [FSF30 materjalid](http://static.fsf.org/nosvn/FSF30-video/) sobivad ka
  - PR
    - paar blogiposti nädalake-kaks enne ?
    - eelinfo uudisnuppude tekstid
