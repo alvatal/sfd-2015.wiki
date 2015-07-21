@@ -1,12 +1,12 @@
 # Vaba Tarkvara Päev 2015
 
-Eesmärk: väike PR üritus ("awareness building") Tallinna kesklinnas (Tammsaare park? Vabaduse väljak?) 1X.09.2015
+Eesmärk: väike PR üritus ("awareness building") Tallinna kesklinnas (Tammsaare park? Vabaduse väljak?) 19.09.2015
 
 Kõnetada kõigi jaoks mõistetava sõnumiga vaba ja avatud tarkvara olulisust tänapäeva tarkvarastunud ühiskonnas (privaatus? turvalisus? android? litsentsi/rahaorjus?)
 
 TODO:
  - orgunn:
-  - [päev kokku leppida (NV või mitte)](/alvatal/sfd-2015/issues/1)
+  - ~~[päev kokku leppida (NV või mitte)](/alvatal/sfd-2015/issues/1)~~
   - [koht kokku leppida](/alvatal/sfd-2015/issues/2)
   - LV kooskõlastus (Martin) [#3](/alvatal/sfd-2015/issues/3)
   - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
