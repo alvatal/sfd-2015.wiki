@@ -6,7 +6,7 @@ Kõnetada kõigi jaoks mõistetava sõnumiga vaba ja avatud tarkvara olulisust t
 
 TODO:
  - orgunn:
-  - ~~[päev kokku leppida (NV või mitte)](/alvatal/sfd-2015/issues/1)~~
+  - ~~[päev kokku leppida (NV või mitte)](/alvatal/sfd-2015/issues/1)~~ laupäev 19.09.2015
   - [koht kokku leppida](/alvatal/sfd-2015/issues/2)
   - LV kooskõlastus (Martin) [#3](/alvatal/sfd-2015/issues/3)
   - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
