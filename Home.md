@@ -11,7 +11,7 @@ TODO:
   - LV kooskõlastus (Martin) [#3](/alvatal/sfd-2015/issues/3)
   - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
   - ITK jms hakkajaid noori kaasata
-  - meeskonna nimekiri
+  - [meeskonna nimekiri](/alvatal/sfd-2015/issues/6)
   - **[läbi töötatud lihtne ja relevantne sõnum](/alvatal/sfd-2015/issues/5)**
  - varustus
   - telk (Martin)
