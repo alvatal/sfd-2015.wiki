@@ -1,4 +1,4 @@
-# Vaba Tarkvara Päev 2015
+# ~~Vaba Tarkvara Päev 2015~~ (CANCELLED)
 
 Eesmärk: väike PR üritus ("awareness building") Tallinna kesklinnas (Tammsaare park? Vabaduse väljak?) 19.09.2015
 
